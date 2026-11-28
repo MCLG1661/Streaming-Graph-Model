@@ -10,7 +10,7 @@
 ![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
-## English overview
+## English Overview
 
 A Neo4j and Cypher graph model for a streaming service. The project demonstrates how to represent entities and relationships in the streaming domain and explore them through graph queries.
 
