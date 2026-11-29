@@ -122,7 +122,7 @@ O relacionamento `WATCHED` também pode armazenar propriedades, como avaliaçõe
 ## 🖼️ Diagrama do Modelo
 
 <p align="center">
-  <img src="Assets/streaming-graph-model.png"
+  <img src="Assets/Streaming-graph-model.png"
        alt="Modelo de dados em grafos da plataforma de streaming"
        width="850">
 </p>
@@ -145,7 +145,7 @@ O modelo é populado com dados de exemplo para permitir a execução das consult
 | Diretores | 5 |
 
 **Total de nós:** 39  
-**Relacionamentos:** 44
+**Relacionamentos:** 47
 
 Esses dados têm finalidade didática e demonstrativa.
 
@@ -275,7 +275,7 @@ Possibilidades de Recomendação
 Streaming-Graph-Model/
 │
 ├── Assets/
-│   └── streaming-graph-model.png
+│   └── Streaming-graph-model.png
 │
 ├── Cypher/
 │   ├── modelo.cypher
@@ -297,7 +297,7 @@ cd Streaming-Graph-Model
 
 ### 2. Configure o Neo4j
 
-Utilize uma instância compatível do Neo4j.
+Utilize uma instância compatível do Neo4j e selecione um banco vazio para a carga demonstrativa. Reexecutar a carga no mesmo banco pode gerar conflitos com as restrições de unicidade.
 
 ### 3. Crie o modelo
 
@@ -317,7 +317,7 @@ Depois, utilize:
 Cypher/consultas.cypher
 ```
 
-para explorar os dados e relacionamentos.
+para explorar os dados e relacionamentos. Execute uma consulta por vez.
 
 ---
 
