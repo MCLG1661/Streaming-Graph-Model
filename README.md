@@ -8,7 +8,7 @@
 ![NoSQL](https://img.shields.io/badge/Database-NoSQL-orange)
 ![Data Modeling](https://img.shields.io/badge/Data-Modeling-7952B3)
 ![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
