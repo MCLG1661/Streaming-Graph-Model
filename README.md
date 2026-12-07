@@ -2,13 +2,13 @@
 
 > Modelagem de dados em grafos para uma plataforma de streaming utilizando **Neo4j e Cypher**.
 
-![Neo4j](https://img.shields.io/badge/Neo4j-Graph%20Database-4581C3?logo=neo4j&logoColor=white)
-![Cypher](https://img.shields.io/badge/Cypher-Query%20Language-018BFF)
-![Graph Database](https://img.shields.io/badge/Database-Graph%20Model-2E8B57)
-![NoSQL](https://img.shields.io/badge/Database-NoSQL-orange)
-![Data Modeling](https://img.shields.io/badge/Data-Modeling-7952B3)
-![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Neo4j](docs/badges/badge-0b34a2b09a13642d70d7.svg)
+![Cypher](docs/badges/badge-5e3a12ef11f255ead0a3.svg)
+![Graph Database](docs/badges/badge-9b6e14c4837da643b8b7.svg)
+![NoSQL](docs/badges/badge-5161e3731d945d7c2a53.svg)
+![Data Modeling](docs/badges/badge-cf957dd27ef86081d6ea.svg)
+![DIO](docs/badges/badge-edecbea5c276617a6324.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
